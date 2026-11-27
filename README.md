@@ -8,18 +8,6 @@
   <img src="https://komarev.com/ghpvc/?username=furkanErenoglu&label=Profile%20views&color=bb9af7&style=for-the-badge" alt="profile views" />
 </p>
 
-### 🤖 Backend × AI — where I'm heading
-
-> Years of production backends taught me how systems scale. Now I'm putting AI inside them.
-
-| | Focus | Toolbox |
-|---|---|---|
-| 🧠 | **LLM-powered services** — AI features behind clean, secure REST APIs | Spring AI · FastAPI · Claude / OpenAI APIs |
-| 📚 | **RAG & semantic search** — grounding models in real data | Embeddings · pgvector · Redis |
-| 🤝 | **AI agents & tool use** — models that call real systems safely | MCP · function calling · multi-agent workflows |
-| 🎙️ | **Voice AI** — natural conversations in Turkish & English | Speech-to-text · text-to-speech · streaming |
-| 📡 | **Production AI** — making it reliable, observable, affordable | Evals · tracing · Kafka · Prometheus |
-
 ### 🛠️ Tech stack
 
 <p align="center">
