@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=7AA2F7&center=true&vCenter=true&width=620&lines=Merhaba%2C+ben+Furkan+%F0%9F%91%8B;Java+%26+Spring+Boot+backend+developer;Building+Turkish-speaking+AI+voice+agents;Python+%E2%80%A2+FastAPI+%E2%80%A2+TypeScript+%E2%80%A2+Docker;Always+shipping+something+new+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=7AA2F7&center=true&vCenter=true&width=620&lines=Merhaba%2C+ben+Furkan+%F0%9F%91%8B;Java+%26+Spring+Boot+backend+developer;Exploring+AI+%26+automation;Python+%E2%80%A2+FastAPI+%E2%80%A2+TypeScript+%E2%80%A2+Docker;Always+shipping+something+new+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
 </p>
 
@@ -18,10 +18,8 @@
 
 ### 🧑‍💻 About me
 
-- 🔭 Currently building **[CallCenter](https://github.com/furkanErenoglu/CallCenter)** — a Turkish-speaking AI appointment assistant
-- 📊 Latest: **[kanal-istatistik](https://github.com/furkanErenoglu/kanal-istatistik)** — YouTube channel stats, three channels in a single-page report
-- 🦷 Shipping admin panels with TypeScript (**[dental-admin](https://github.com/furkanErenoglu/dental-admin)**)
 - ☕ Backend roots: Java, Spring Boot, Spring Security, SQL
+- 🐍 Building with Python, FastAPI and TypeScript
 - 🤖 Exploring LLMs, voice AI and multi-agent systems
 
 ### 🛠️ Tech stack
@@ -29,15 +27,6 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,spring,python,fastapi,ts,js,react,html,css&perline=9" alt="languages" /><br/>
   <img src="https://skillicons.dev/icons?i=postgres,mysql,docker,git,github,githubactions,linux,idea,vscode&perline=9" alt="tools" />
-</p>
-
-### 🚀 Featured projects
-
-<p align="center">
-  <a href="https://github.com/furkanErenoglu/CallCenter"><img src="https://github-readme-stats.vercel.app/api/pin/?username=furkanErenoglu&repo=CallCenter&theme=tokyonight&hide_border=true" alt="CallCenter" /></a>
-  <a href="https://github.com/furkanErenoglu/kanal-istatistik"><img src="https://github-readme-stats.vercel.app/api/pin/?username=furkanErenoglu&repo=kanal-istatistik&theme=tokyonight&hide_border=true" alt="kanal-istatistik" /></a>
-  <a href="https://github.com/furkanErenoglu/dental-admin"><img src="https://github-readme-stats.vercel.app/api/pin/?username=furkanErenoglu&repo=dental-admin&theme=tokyonight&hide_border=true" alt="dental-admin" /></a>
-  <a href="https://github.com/furkanErenoglu/e-commerce-garajimda"><img src="https://github-readme-stats.vercel.app/api/pin/?username=furkanErenoglu&repo=e-commerce-garajimda&theme=tokyonight&hide_border=true" alt="e-commerce-garajimda" /></a>
 </p>
 
 ### 📈 GitHub stats
