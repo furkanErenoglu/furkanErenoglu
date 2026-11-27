@@ -97,10 +97,10 @@
     <text class="in" style="animation-delay:2.25s" y="214"><tspan class="key">Front</tspan><tspan x="88">React 19 · TypeScript · Tailwind</tspan></text>
     <text class="in" style="animation-delay:2.40s" y="238"><tspan class="key">Data</tspan><tspan x="88">PostgreSQL · Redis · Kafka · RabbitMQ</tspan></text>
     <text class="in" style="animation-delay:2.55s" y="262"><tspan class="key">Ops</tspan><tspan x="88">AWS · Docker · Keycloak · Prometheus</tspan></text>
-    <text class="in" style="animation-delay:2.70s" y="286"><tspan class="key">Now</tspan><tspan x="88">full-stack on national-scale health systems</tspan></text>
+    <text class="in" style="animation-delay:2.70s" y="286"><tspan class="key">Next</tspan><tspan x="88">LLM apps · AI agents · RAG · MCP</tspan></text>
     <text class="in" style="animation-delay:2.85s" y="310"><tspan class="key">Uptime</tspan><tspan x="88">4+ years in production</tspan></text>
     <g class="in" style="animation-delay:3.00s">
-      <text y="334"><tspan class="key">Status</tspan><tspan x="104">shipping something new</tspan></text>
+      <text y="334"><tspan class="key">Status</tspan><tspan x="104">building AI into the backend</tspan></text>
       <circle class="pulse" cx="92" cy="329" r="4" fill="#9ece6a"/>
     </g>
     <g class="in" style="animation-delay:3.15s">

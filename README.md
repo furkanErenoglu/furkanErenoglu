@@ -8,20 +8,23 @@
   <img src="https://komarev.com/ghpvc/?username=furkanErenoglu&label=Profile%20views&color=bb9af7&style=for-the-badge" alt="profile views" />
 </p>
 
-### 🧭 Journey
+### 🤖 Backend × AI — where I'm heading
 
-| | |
-|---|---|
-| **2025 → now** | Full-stack engineer on national-scale healthcare registry systems — 12+ microservices, Java 17 / Spring Boot 3, React 19 |
-| **2023 – 2025** | Back-end developer for an e-commerce & real-estate platform — AWS, Kafka, Redis, Docker, CI/CD |
-| **2022 – 2023** | Intern → full-time back-end developer — REST services, PostgreSQL |
-| **2019 – 2023** | BSc Mathematics, Eskişehir Technical University |
+> Years of production backends taught me how systems scale. Now I'm putting AI inside them.
+
+| | Focus | Toolbox |
+|---|---|---|
+| 🧠 | **LLM-powered services** — AI features behind clean, secure REST APIs | Spring AI · FastAPI · Claude / OpenAI APIs |
+| 📚 | **RAG & semantic search** — grounding models in real data | Embeddings · pgvector · Redis |
+| 🤝 | **AI agents & tool use** — models that call real systems safely | MCP · function calling · multi-agent workflows |
+| 🎙️ | **Voice AI** — natural conversations in Turkish & English | Speech-to-text · text-to-speech · streaming |
+| 📡 | **Production AI** — making it reliable, observable, affordable | Evals · tracing · Kafka · Prometheus |
 
 ### 🛠️ Tech stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,spring,hibernate,kafka,rabbitmq,redis,postgres&perline=9" alt="backend" /><br/>
-  <img src="https://skillicons.dev/icons?i=react,ts,js,tailwind,vite,python&perline=9" alt="frontend" /><br/>
+  <img src="https://skillicons.dev/icons?i=python,fastapi,react,ts,js,tailwind,vite&perline=9" alt="ai &amp; frontend" /><br/>
   <img src="https://skillicons.dev/icons?i=aws,docker,nginx,prometheus,maven,git,githubactions,azure,idea&perline=9" alt="devops" />
 </p>
 
