@@ -1,26 +1,11 @@
-<!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:7aa2f7,100:bb9af7&height=200&section=header&text=Furkan%20Erenoğlu&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Backend%20%E2%80%A2%20AI%20%E2%80%A2%20Automation&descAlignY=56&descSize=18" alt="Furkan Erenoğlu" />
-</p>
-
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=7AA2F7&center=true&vCenter=true&width=620&lines=Merhaba%2C+ben+Furkan+%F0%9F%91%8B;Java+%26+Spring+Boot+backend+developer;Exploring+AI+%26+automation;Python+%E2%80%A2+FastAPI+%E2%80%A2+TypeScript+%E2%80%A2+Docker;Always+shipping+something+new+%F0%9F%9A%80" alt="Typing SVG" />
-  </a>
+  <img src="./assets/terminal.svg" width="100%" alt="neofetch-style terminal: Furkan Erenoğlu — Backend Developer · Java · Spring Boot · Python" />
 </p>
 
 <p align="center">
   <a href="https://github.com/furkanErenoglu?tab=followers"><img src="https://img.shields.io/github/followers/furkanErenoglu?label=Followers&style=for-the-badge&color=7aa2f7&labelColor=1a1b27" alt="followers" /></a>
   <img src="https://komarev.com/ghpvc/?username=furkanErenoglu&label=Profile%20views&color=bb9af7&style=for-the-badge" alt="profile views" />
 </p>
-
----
-
-### 🧑‍💻 About me
-
-- ☕ Backend roots: Java, Spring Boot, Spring Security, SQL
-- 🐍 Building with Python, FastAPI and TypeScript
-- 🤖 Exploring LLMs, voice AI and multi-agent systems
 
 ### 🛠️ Tech stack
 
@@ -40,7 +25,6 @@
   <img src="https://streak-stats.demolab.com?user=furkanErenoglu&theme=tokyonight&hide_border=true" alt="streak" />
 </p>
 
-<!-- Footer -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:bb9af7,50:7aa2f7,100:1a1b27&height=110&section=footer" alt="footer" />
 </p>
