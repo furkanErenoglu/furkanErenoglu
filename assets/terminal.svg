@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="390" viewBox="0 0 900 390" role="img" aria-label="Terminal: neofetch for Furkan Erenoğlu">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="434" viewBox="0 0 900 434" role="img" aria-label="Terminal: neofetch for Furkan Erenoğlu, Back-End / Full-Stack Developer">
   <defs>
     <linearGradient id="art" gradientUnits="userSpaceOnUse" x1="44" y1="110" x2="250" y2="236">
       <stop offset="0" stop-color="#7dcfff"/>
@@ -9,7 +9,7 @@
       <feGaussianBlur stdDeviation="3" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-    <clipPath id="win"><rect x="10" y="10" width="880" height="370" rx="14"/></clipPath>
+    <clipPath id="win"><rect x="10" y="10" width="880" height="414" rx="14"/></clipPath>
   </defs>
   <style>
     text { font-family: ui-monospace, "SFMono-Regular", "JetBrains Mono", Consolas, Menlo, monospace; font-size: 15px; fill: #c0caf5; white-space: pre; }
@@ -29,7 +29,7 @@
     @keyframes pop { from { opacity: 0; transform: scale(.2); } to { opacity: 1; transform: scale(1); } }
     @keyframes blink { 50% { opacity: 0; } }
     @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .25; } }
-    @keyframes scan { from { transform: translateY(-60px); } to { transform: translateY(420px); } }
+    @keyframes scan { from { transform: translateY(-60px); } to { transform: translateY(470px); } }
     @media (prefers-reduced-motion: reduce) {
       .in, .px, .type, .cursor, .pulse, .scan { animation: none; opacity: 1; }
       .type { transform: translateX(212px); }
@@ -37,7 +37,7 @@
   </style>
 
   <!-- window -->
-  <rect x="10" y="10" width="880" height="370" rx="14" fill="#1a1b26" stroke="#292e42"/>
+  <rect x="10" y="10" width="880" height="414" rx="14" fill="#1a1b26" stroke="#292e42"/>
   <g clip-path="url(#win)">
     <rect x="10" y="10" width="880" height="36" fill="#16161e"/>
     <rect class="scan" x="10" y="0" width="880" height="60" fill="#7aa2f7" opacity=".035"/>
@@ -92,31 +92,32 @@
   <g transform="translate(330 0)">
     <text class="in" style="animation-delay:1.6s" y="118"><tspan class="host">furkan</tspan><tspan class="muted">@</tspan><tspan class="host">github</tspan></text>
     <text class="in muted" style="animation-delay:1.8s" y="140">────────────────────────────</text>
-    <text class="in" style="animation-delay:1.95s" y="166"><tspan class="key">Role    </tspan>  Backend Developer</text>
-    <text class="in" style="animation-delay:2.1s" y="190"><tspan class="key">Core    </tspan>  Java · Spring Boot · Spring Security</text>
-    <text class="in" style="animation-delay:2.25s" y="214"><tspan class="key">Also    </tspan>  Python · FastAPI · TypeScript</text>
-    <text class="in" style="animation-delay:2.4s" y="238"><tspan class="key">Ops     </tspan>  Docker · SQL · GitHub Actions</text>
-    <text class="in" style="animation-delay:2.55s" y="262"><tspan class="key">Into    </tspan>  LLMs · AI agents · automation</text>
-    <text class="in" style="animation-delay:2.7s" y="286"><tspan class="key">Uptime  </tspan>  coding since 2023</text>
-    <g class="in" style="animation-delay:2.85s">
-      <text y="310"><tspan class="key">Status</tspan><tspan x="104">shipping something new</tspan></text>
-      <circle class="pulse" cx="90" cy="305" r="4" fill="#9ece6a"/>
+    <text class="in" style="animation-delay:1.95s" y="166"><tspan class="key">Role</tspan><tspan x="88">Back-End / Full-Stack Developer</tspan></text>
+    <text class="in" style="animation-delay:2.10s" y="190"><tspan class="key">Core</tspan><tspan x="88">Java 17 · Spring Boot 3 · Microservices</tspan></text>
+    <text class="in" style="animation-delay:2.25s" y="214"><tspan class="key">Front</tspan><tspan x="88">React 19 · TypeScript · Tailwind</tspan></text>
+    <text class="in" style="animation-delay:2.40s" y="238"><tspan class="key">Data</tspan><tspan x="88">PostgreSQL · Redis · Kafka · RabbitMQ</tspan></text>
+    <text class="in" style="animation-delay:2.55s" y="262"><tspan class="key">Ops</tspan><tspan x="88">AWS · Docker · Keycloak · Prometheus</tspan></text>
+    <text class="in" style="animation-delay:2.70s" y="286"><tspan class="key">Now</tspan><tspan x="88">full-stack on national-scale health systems</tspan></text>
+    <text class="in" style="animation-delay:2.85s" y="310"><tspan class="key">Uptime</tspan><tspan x="88">4+ years in production</tspan></text>
+    <g class="in" style="animation-delay:3.00s">
+      <text y="334"><tspan class="key">Status</tspan><tspan x="104">shipping something new</tspan></text>
+      <circle class="pulse" cx="92" cy="329" r="4" fill="#9ece6a"/>
     </g>
-    <g class="in" style="animation-delay:3s">
-      <rect x="0"   y="324" width="26" height="14" rx="3" fill="#f7768e"/>
-      <rect x="30"  y="324" width="26" height="14" rx="3" fill="#ff9e64"/>
-      <rect x="60"  y="324" width="26" height="14" rx="3" fill="#e0af68"/>
-      <rect x="90"  y="324" width="26" height="14" rx="3" fill="#9ece6a"/>
-      <rect x="120" y="324" width="26" height="14" rx="3" fill="#7dcfff"/>
-      <rect x="150" y="324" width="26" height="14" rx="3" fill="#7aa2f7"/>
-      <rect x="180" y="324" width="26" height="14" rx="3" fill="#bb9af7"/>
-      <rect x="210" y="324" width="26" height="14" rx="3" fill="#c0caf5"/>
+    <g class="in" style="animation-delay:3.15s">
+      <rect x="0"   y="348" width="26" height="14" rx="3" fill="#f7768e"/>
+      <rect x="30"  y="348" width="26" height="14" rx="3" fill="#ff9e64"/>
+      <rect x="60"  y="348" width="26" height="14" rx="3" fill="#e0af68"/>
+      <rect x="90"  y="348" width="26" height="14" rx="3" fill="#9ece6a"/>
+      <rect x="120" y="348" width="26" height="14" rx="3" fill="#7dcfff"/>
+      <rect x="150" y="348" width="26" height="14" rx="3" fill="#7aa2f7"/>
+      <rect x="180" y="348" width="26" height="14" rx="3" fill="#bb9af7"/>
+      <rect x="210" y="348" width="26" height="14" rx="3" fill="#c0caf5"/>
     </g>
   </g>
 
   <!-- prompt -->
-  <g class="in" style="animation-delay:3.2s">
-    <text x="34" y="360"><tspan class="ok">❯ </tspan></text>
-    <rect class="cursor" x="54" y="347" width="9" height="17" fill="#c0caf5"/>
+  <g class="in" style="animation-delay:3.30s">
+    <text x="34" y="404"><tspan class="ok">❯ </tspan></text>
+    <rect class="cursor" x="54" y="391" width="9" height="17" fill="#c0caf5"/>
   </g>
 </svg>
